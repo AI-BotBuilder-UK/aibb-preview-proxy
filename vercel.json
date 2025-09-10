@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "name": "aibb-preview-proxy",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://preview-0b1cdt8q--ai-modular-scalable-12.deploypad.app/$1"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=60"
+        }
+      ]
+    }
+  ]
+}
